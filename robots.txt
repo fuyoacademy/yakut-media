@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fuyoacademy.github.io/yakut-media/sitemap.xml
