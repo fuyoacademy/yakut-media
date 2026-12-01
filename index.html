@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mus Zan | فيديو، تصميم، سوشيال ميديا ومواقع</title>
+<meta name="description" content="إعلانات فيديو وريلز، لوجو موشن، إدارة حسابات سوشيال ميديا، تصميم بوستات، ومواقع ويب. اطلب خدمتك واستلم عرض سعر.">
+<meta property="og:title" content="Mus Zan | اطلب خدمتك">
+<meta property="og:description" content="فيديو، تصميم، سوشيال ميديا ومواقع. اطلب واستلم عرض سعر على واتساب.">
+<style>
+:root{--bg:#0e1116;--card:#171c24;--line:#262d38;--txt:#eef1f5;--mut:#9aa5b4;--acc:#f5b942;--acc2:#2dd4a7}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.7}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:20px;letter-spacing:.5px}.logo b{color:var(--acc)}
+.lang{background:none;border:1px solid var(--line);color:var(--txt);padding:6px 14px;border-radius:20px;cursor:pointer;font-size:14px}
+.hero{padding:48px 0 36px}
+.hero h1{font-size:clamp(28px,6vw,48px);line-height:1.25;margin:0 0 14px}
+.hero h1 span{color:var(--acc)}
+.hero p{color:var(--mut);font-size:18px;max-width:620px;margin:0 0 26px}
+.btn{display:inline-block;background:var(--acc);color:#1a1300;font-weight:700;padding:13px 26px;border-radius:12px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--txt);border:1px solid var(--line);margin-inline-start:10px}
+h2{font-size:26px;margin:52px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.card .pick{color:var(--acc2);font-size:14px;cursor:pointer;background:none;border:0;padding:0;font-weight:600}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#1a1300;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--mut)}
+input,select,textarea{background:#0e1116;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:12px;font:inherit;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row{grid-template-columns:1fr}.btn.alt{margin:10px 0 0}}
+.note{color:var(--mut);font-size:14px}
+.err{color:#ff7b7b;font-size:14px;min-height:20px}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 40px;color:var(--mut);font-size:14px;text-align:center}
+[data-en]{display:none}
+html[lang=en] [data-ar]{display:none}html[lang=en] [data-en]{display:revert}
+html[lang=en] body{direction:ltr}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">MUS<b>ZAN</b></div><button class="lang" id="lang">English</button></header>
+
+<section class="hero">
+<h1><span data-ar>فيديو وتصميم وسوشيال ميديا ومواقع</span><span data-en>Video, design, social media and websites</span><br><span data-ar style="color:var(--txt)">لبراندك، بتسليم في الميعاد.</span><span data-en style="color:var(--txt)">for your brand, delivered on time.</span></h1>
+<p data-ar>اكتب طلبك، تستلم عرض سعر ومدة التسليم على واتساب، وبعد الاتفاق يبدأ الشغل.</p>
+<p data-en>Send your request, get a quote and delivery time on WhatsApp, and work starts once we agree.</p>
+<a class="btn" href="#order"><span data-ar>اطلب الآن</span><span data-en>Order now</span></a>
+<a class="btn alt" href="#services"><span data-ar>الخدمات</span><span data-en>Services</span></a>
+</section>
+
+<section id="services">
+<h2><span data-ar>الخدمات</span><span data-en>Services</span></h2>
+<div class="grid" id="cards"></div>
+</section>
+
+<section>
+<h2><span data-ar>إزاي الشغل بيمشي</span><span data-en>How it works</span></h2>
+<div class="steps">
+<div class="step"><b data-ar>ابعت طلبك</b><b data-en>Send your request</b><p class="note" data-ar>اختار الخدمة واكتب التفاصيل.</p><p class="note" data-en>Pick a service and add details.</p></div>
+<div class="step"><b data-ar>عرض السعر</b><b data-en>Get a quote</b><p class="note" data-ar>أرد عليك بالسعر والمدة على واتساب.</p><p class="note" data-en>I reply with price and timeline on WhatsApp.</p></div>
+<div class="step"><b data-ar>الدفع والبدء</b><b data-en>Pay and start</b><p class="note" data-ar>بعد الاتفاق أرسل لك طريقة الدفع ويبدأ التنفيذ.</p><p class="note" data-en>After we agree I send payment details and work begins.</p></div>
+<div class="step"><b data-ar>التسليم</b><b data-en>Delivery</b><p class="note" data-ar>تستلم الملفات النهائية ومعاها تعديل مناسب.</p><p class="note" data-en>You get final files plus a fair round of edits.</p></div>
+</div>
+</section>
+
+<section id="order">
+<h2><span data-ar>اطلب خدمتك</span><span data-en>Request a service</span></h2>
+<form id="f" novalidate>
+<div class="row">
+<label><span data-ar>الاسم</span><span data-en>Name</span><input id="name" autocomplete="name"></label>
+<label><span data-ar>رقم واتساب أو إيميلك</span><span data-en>Your WhatsApp or email</span><input id="contact" autocomplete="off"></label>
+</div>
+<div class="row">
+<label><span data-ar>الخدمة</span><span data-en>Service</span><select id="service"></select></label>
+<label><span data-ar>الموعد المطلوب (اختياري)</span><span data-en>Deadline (optional)</span><input id="deadline"></label>
+</div>
+<label><span data-ar>تفاصيل الطلب</span><span data-en>Request details</span><textarea id="details"></textarea></label>
+<div class="err" id="err"></div>
+<button class="btn" type="submit"><span data-ar>إرسال الطلب على واتساب</span><span data-en>Send request on WhatsApp</span></button>
+<p class="note" data-ar>هيفتح واتساب برسالة جاهزة فيها طلبك، اضغط إرسال. لن يُطلب منك أي دفع قبل الاتفاق على السعر.</p>
+<p class="note" data-en>WhatsApp opens with your request ready. Press send. No payment is asked before we agree on a price.</p>
+</form>
+</section>
+
+<footer>© Mus Zan</footer>
+</div>
+<script>
+var WA="96899688620";
+var S=[
+["ads","إعلانات فيديو وريلز","Video ads and reels","فيديوهات قصيرة للإعلان والسوشيال ميديا بسيناريو ومونتاج.","Short promo videos for ads and social with script and edit."],
+["logo","لوجو موشن","Logo animation","تحريك لوجو البراند بشكل احترافي.","A clean animation of your brand logo."],
+["smm","إدارة حسابات سوشيال ميديا","Social media management","خطة محتوى، تصاميم، فيديوهات، والرد على الرسائل.","Content plan, designs, videos and replies."],
+["posts","تصميم بوستات","Post designs","بوستات بهوية البراند لإنستغرام وفيسبوك.","On-brand posts for Instagram and Facebook."],
+["web","مواقع وتطبيقات ويب","Websites and web apps","موقع لبراندك أو نظام مخصص بلوحات تحكم.","A website for your brand or a custom system with dashboards."],
+["other","طلب آخر","Something else","اكتب فكرتك وأرد عليك.","Describe your idea and I will reply."]];
+var L="ar";
+var cards=document.getElementById("cards"),sel=document.getElementById("service");
+S.forEach(function(s){
+ cards.insertAdjacentHTML("beforeend",'<div class="card"><h3><span data-ar>'+s[1]+'</span><span data-en>'+s[2]+'</span></h3><p data-ar>'+s[3]+'</p><p data-en>'+s[4]+'</p><button class="pick" data-k="'+s[0]+'"><span data-ar>اطلب هذه الخدمة</span><span data-en>Order this</span></button></div>');
+ var o=document.createElement("option");o.value=s[0];o.textContent=s[1]+" / "+s[2];sel.appendChild(o);
+});
+cards.addEventListener("click",function(e){var b=e.target.closest(".pick");if(!b)return;sel.value=b.dataset.k;document.getElementById("order").scrollIntoView({behavior:"smooth"});});
+document.getElementById("lang").onclick=function(){
+ L=L==="ar"?"en":"ar";var h=document.documentElement;h.lang=L;h.dir=L==="ar"?"rtl":"ltr";this.textContent=L==="ar"?"English":"العربية";
+};
+document.getElementById("f").addEventListener("submit",function(e){
+ e.preventDefault();
+ var n=name.value.trim(),c=contact.value.trim(),d=details.value.trim(),sv=S.filter(function(x){return x[0]===sel.value})[0];
+ var err=document.getElementById("err");
+ if(!n||!c||d.length<10){err.textContent=L==="ar"?"اكتب الاسم ووسيلة التواصل وتفاصيل الطلب (10 حروف على الأقل).":"Please add your name, a contact and request details (10+ characters).";return;}
+ err.textContent="";
+ var msg="طلب جديد من الموقع / New request\nالاسم: "+n+"\nالتواصل: "+c+"\nالخدمة: "+sv[1]+" / "+sv[2]+(deadline.value.trim()?"\nالموعد: "+deadline.value.trim():"")+"\nالتفاصيل: "+d;
+ window.location.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+});
+</script>
+</body>
+</html>
