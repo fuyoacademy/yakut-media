@@ -10,18 +10,18 @@
 <meta property="og:description" content="فيديو، تصميم، سوشيال ميديا ومواقع. اطلب واستلم عرض سعر على واتساب.">
 <style>
 :root{
-  --bg:#090c10;
-  --bg-elev:#10151d;
-  --card:#131923;
-  --card-hover:#18202d;
+  --bg:#0c0713;
+  --bg-elev:#140b1e;
+  --card:#170d23;
+  --card-hover:#20122f;
   --line:rgba(255,255,255,.08);
-  --line-hover:rgba(245,185,66,.35);
-  --txt:#f2f5f9;
-  --mut:#94a0b2;
-  --acc:#f5b942;
-  --acc-glow:rgba(245,185,66,.16);
-  --acc2:#2dd4a7;
-  --acc2-glow:rgba(45,212,167,.12);
+  --line-hover:rgba(229,21,95,.35);
+  --txt:#f7f2fa;
+  --mut:#a99bb8;
+  --acc:#ff4388;
+  --acc-glow:rgba(229,21,95,.16);
+  --acc2:#c36bff;
+  --acc2-glow:rgba(176,75,230,.12);
   --radius:18px;
 }
 *{box-sizing:border-box}
@@ -40,9 +40,9 @@ body::before{
   position:fixed;
   inset:0;
   background:
-    radial-gradient(circle at 82% -8%, rgba(245,185,66,.12), transparent 42%),
-    radial-gradient(circle at 12% 18%, rgba(45,212,167,.07), transparent 38%),
-    radial-gradient(circle at 50% 95%, rgba(245,185,66,.05), transparent 45%);
+    radial-gradient(circle at 82% -8%, rgba(229,21,95,.12), transparent 42%),
+    radial-gradient(circle at 12% 18%, rgba(176,75,230,.07), transparent 38%),
+    radial-gradient(circle at 50% 95%, rgba(229,21,95,.05), transparent 45%);
   pointer-events:none;
   z-index:-1;
 }
@@ -88,7 +88,7 @@ header{
 }
 .lang:hover{
   border-color:var(--acc);
-  background:rgba(245,185,66,.08);
+  background:rgba(229,21,95,.08);
   color:var(--acc);
 }
 
@@ -103,8 +103,8 @@ header{
   gap:8px;
   padding:6px 14px;
   border-radius:999px;
-  background:rgba(245,185,66,.09);
-  border:1px solid rgba(245,185,66,.24);
+  background:rgba(229,21,95,.09);
+  border:1px solid rgba(229,21,95,.24);
   color:var(--acc);
   font-size:13px;
   font-weight:600;
@@ -127,7 +127,7 @@ header{
   max-width:820px;
 }
 .hero h1 span{
-  background:linear-gradient(120deg, #ffd166 0%, var(--acc) 55%, #e09619 100%);
+  background:linear-gradient(120deg, #ff5c97 0%, var(--acc) 55%, #9c1d86 100%);
   -webkit-background-clip:text;
   -webkit-text-fill-color:transparent;
 }
@@ -153,8 +153,8 @@ header{
   align-items:center;
   justify-content:center;
   gap:8px;
-  background:linear-gradient(135deg, #f9c758 0%, var(--acc) 100%);
-  color:#171000;
+  background:linear-gradient(135deg, #ff5c97 0%, var(--acc) 100%);
+  color:#fff;
   font-weight:800;
   padding:14px 28px;
   border-radius:13px;
@@ -162,12 +162,12 @@ header{
   border:0;
   font-size:15.5px;
   cursor:pointer;
-  box-shadow:0 8px 24px -6px rgba(245,185,66,.4);
+  box-shadow:0 8px 24px -6px rgba(229,21,95,.4);
   transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
 }
 .btn:hover{
   transform:translateY(-2px);
-  box-shadow:0 12px 28px -4px rgba(245,185,66,.52);
+  box-shadow:0 12px 28px -4px rgba(229,21,95,.52);
   filter:brightness(1.04);
 }
 .btn:active{transform:translateY(0)}
@@ -204,8 +204,8 @@ header{
   flex:0 0 36px;
   height:36px;
   border-radius:10px;
-  background:rgba(45,212,167,.1);
-  border:1px solid rgba(45,212,167,.22);
+  background:rgba(176,75,230,.1);
+  border:1px solid rgba(176,75,230,.22);
   color:var(--acc2);
   display:flex;
   align-items:center;
@@ -252,7 +252,7 @@ h2{
   gap:18px;
 }
 .card{
-  background:linear-gradient(165deg, var(--card) 0%, #0f141c 100%);
+  background:linear-gradient(165deg, var(--card) 0%, #110920 100%);
   border:1px solid var(--line);
   border-radius:var(--radius);
   padding:24px;
@@ -267,7 +267,7 @@ h2{
   content:"";
   position:absolute;
   inset:0;
-  background:radial-gradient(circle at top right, rgba(245,185,66,.08), transparent 60%);
+  background:radial-gradient(circle at top right, rgba(229,21,95,.08), transparent 60%);
   opacity:0;
   transition:opacity .25s ease;
   pointer-events:none;
@@ -275,7 +275,7 @@ h2{
 .card:hover{
   transform:translateY(-4px);
   border-color:var(--line-hover);
-  background:linear-gradient(165deg, var(--card-hover) 0%, #111722 100%);
+  background:linear-gradient(165deg, var(--card-hover) 0%, #190e29 100%);
   box-shadow:0 16px 34px -12px rgba(0,0,0,.65);
 }
 .card:hover::before{opacity:1}
@@ -304,8 +304,8 @@ h2{
   color:var(--acc2);
   font-size:14px;
   cursor:pointer;
-  background:rgba(45,212,167,.08);
-  border:1px solid rgba(45,212,167,.22);
+  background:rgba(176,75,230,.08);
+  border:1px solid rgba(176,75,230,.22);
   padding:8px 14px;
   border-radius:10px;
   font-weight:700;
@@ -315,7 +315,7 @@ h2{
   transition:all .2s ease;
 }
 .card .pick:hover{
-  background:rgba(45,212,167,.16);
+  background:rgba(176,75,230,.16);
   border-color:var(--acc2);
   transform:translateX(-2px);
 }
@@ -329,7 +329,7 @@ html[lang=en] .card .pick:hover{transform:translateX(2px)}
   gap:18px;
 }
 .step{
-  background:linear-gradient(165deg, var(--card) 0%, #0f141c 100%);
+  background:linear-gradient(165deg, var(--card) 0%, #110920 100%);
   border:1px solid var(--line);
   border-radius:var(--radius);
   padding:22px;
@@ -346,14 +346,14 @@ html[lang=en] .card .pick:hover{transform:translateX(2px)}
   width:34px;
   height:34px;
   border-radius:11px;
-  background:linear-gradient(135deg, #f9c758 0%, var(--acc) 100%);
-  color:#171000;
+  background:linear-gradient(135deg, #ff5c97 0%, var(--acc) 100%);
+  color:#fff;
   font-weight:900;
   font-size:15px;
   align-items:center;
   justify-content:center;
   margin-bottom:14px;
-  box-shadow:0 6px 16px -4px rgba(245,185,66,.4);
+  box-shadow:0 6px 16px -4px rgba(229,21,95,.4);
 }
 .step b{
   display:block;
@@ -369,8 +369,8 @@ html[lang=en] .card .pick:hover{transform:translateX(2px)}
 
 /* Order Form */
 .order-box{
-  background:linear-gradient(170deg, #141b26 0%, #0e131b 100%);
-  border:1px solid rgba(245,185,66,.22);
+  background:linear-gradient(170deg, #180e26 0%, #0f0819 100%);
+  border:1px solid rgba(229,21,95,.22);
   border-radius:22px;
   padding:30px;
   box-shadow:0 24px 50px -20px rgba(0,0,0,.75);
@@ -387,7 +387,7 @@ label{
   color:var(--txt);
 }
 input,select,textarea{
-  background:#090c10;
+  background:#0c0713;
   border:1px solid var(--line);
   color:var(--txt);
   border-radius:12px;
@@ -408,8 +408,8 @@ textarea{min-height:126px;resize:vertical}
 .payment-note{
   padding:14px 16px;
   border-radius:12px;
-  background:rgba(45,212,167,.06);
-  border:1px solid rgba(45,212,167,.18);
+  background:rgba(176,75,230,.06);
+  border:1px solid rgba(176,75,230,.18);
   color:#c5d3e0;
   font-size:13.5px;
   line-height:1.65;
